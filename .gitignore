@@ -1,0 +1,12 @@
+node_modules/
+.output
+*.tar.gz
+*.json
+solana-keypair.json
+kit/
+output/
+transcripts.tar.gz
+.main.ts.baseline
+!.makefun/
+!.makefun/owner.json
+!.makefun/freshness.json
